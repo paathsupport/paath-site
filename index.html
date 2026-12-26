@@ -36,7 +36,7 @@
 <body>
 <main>
   <h1>PAATH Privacy Policy</h1>
-  <p class="updated">Last updated: 16 November 2026</p>
+  <p class="updated">Last updated: 26 December 2026</p>
 
   <p class="lead">PAATH is developed as an independent project. This policy explains what PAATH does with your data. The short version: PAATH does not collect, store, or share your personal data. The only thing that can reach the developer is a diagnostic log, and only if you choose to send it.</p>
 
@@ -45,10 +45,19 @@
 
   <h2>On-device processing</h2>
   <p>PAATH runs an Android Auto session on your phone and streams it to a web browser on your local Wi-Fi hotspot, such as your car's built-in browser. This stream stays on the local link between your phone and that browser. It does not pass through any server operated by the developer or by a third party.</p>
-  <p>PAATH reads only its Bluetooth connection to the car you paired, so it can start and stop automatically. It never scans for Bluetooth devices and does not ask for the location permission.</p>
+  <p>PAATH reads only its Bluetooth connection to the car you paired, so it can start and stop automatically, and, with the battery feature, its own Bluetooth link to that car. PAATH itself never scans for Bluetooth devices (Android's own pairing screen finds the car), and it does not ask for the location permission.</p>
+  <p>If you set up the battery for Google Maps, PAATH pairs its own read-only key with your Tesla and, while Android Auto runs, reads over Bluetooth the battery, the values Google Maps' energy estimate needs, and the destination of the car's own navigation with its distance, time and battery at arrival. These stay on your phone. PAATH gives the battery figures to Google Maps on your phone, through Android Auto; Google Maps handles them under Google's privacy policy. Nothing is sent to the developer.</p>
+  <p>To set this up, PAATH can read your car's VIN with the camera. The picture is read on your phone by Google Play services' text recognition and is neither kept nor sent; the VIN is kept only on your phone.</p>
+  <p>If you use Open in Waze, or turn on opening the car's destination automatically, PAATH hands the destination to the Waze app on your phone, which handles it under its own privacy policy.</p>
+  <p>If you turn on Turn the screen off once the route starts, PAATH uses an Android accessibility service only to turn the screen off, as the side key does, after PAATH itself turned the screen on to open the route. It reads nothing on the screen, and collects or shares nothing.</p>
+  <p>If the developer's Tesomate app is also on your phone, the two apps tell each other only when one of them is using the car's Bluetooth, so they take turns. Nothing else passes between them.</p>
   <p>Steering wheel media control reads the playing song's title, artist, album and picture from Android Auto to show them on your car's screen; they stay on your phone and the car and are never logged or sent anywhere.</p>
   <p>If you use the voice assistant from your car's screen, your car's browser asks for its microphone and sends your voice over the local link to Android Auto on your phone. PAATH only passes it on: it does not record, store, or send it anywhere else.</p>
-  <p>If you choose to set up the separate Shizuku app, PAATH uses it only on your phone, to turn your hotspot on and off and to allow PAATH to read your hotspot's channel. Nothing from this is sent anywhere.</p>
+  <p>If you choose to set up the separate Shizuku app, PAATH uses it only on your phone: to turn your hotspot on and off, to turn Wi-Fi and Wi-Fi scanning off and back on around that, and to read for the diagnostic log the hotspot's channel and band, how busy the phone is and what kind of sound is playing. Nothing from this is sent anywhere.</p>
+
+  <p>While Android Auto runs, PAATH reads from it whether a route is running and whether Google Maps or another app is guiding, to set the sound and the arrival window. Where you are going is not read from it.</p>
+
+  <p>If you choose Export, PAATH saves a file where you pick. It holds your PAATH settings and what PAATH learned about your cars, including the car's VIN and Bluetooth address, but not PAATH's key to the car. It leaves your phone only if you send or store it elsewhere.</p>
 
   <h2>Diagnostic log</h2>
   <p>PAATH keeps a diagnostic log on your phone, limited in size. If you choose Share log, PAATH hands the log to the app you pick. The log contains technical details such as your phone model and Android version and the connection's measurements; it names your car only as "car 1" and holds no Bluetooth name or address. It leaves your phone only if you send it.</p>
@@ -56,10 +65,12 @@
   <h2>Network connections</h2>
   <p>PAATH makes a small number of network requests that do not include your personal data:</p>
   <p>It may fetch a security certificate needed for the local browser connection from a certificate provider and a public file host.</p>
+  <p>When the car page stops, PAATH may check whether the phone has internet, with Google's standard connectivity address.</p>
+  <p>When you tap a setup video, PAATH reads the video's current address from its own website, then opens the video in the app you use for it.</p>
   <p>The optional donation button opens an external donation page in your browser. If you choose to donate, that page is operated by a third party and is subject to its own privacy policy.</p>
 
   <h2>Data sharing</h2>
-  <p>PAATH does not share any data with anyone.</p>
+  <p>PAATH does not share any data with anyone. What it hands to Google Maps and Waze on your phone, at your request, is described above.</p>
 
   <h2>Children</h2>
   <p>PAATH is a utility for drivers and is not directed at children.</p>
